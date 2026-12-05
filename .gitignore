@@ -1,0 +1,4 @@
+*.vcd
+*_sim
+/samples/verilog/FA
+/samples/verilog/ha_sim
